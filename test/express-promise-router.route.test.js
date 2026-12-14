@@ -125,7 +125,7 @@ describe("new Router().route(...)", function () {
     });
     router.use(function (req, res) {
       callback();
-      res.send(500);
+      res.sendStatus(500);
     });
 
     return bootstrap(router)
